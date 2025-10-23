@@ -12,6 +12,8 @@ A responsive, frontend-only food delivery application built with **HTML**, **CSS
 - **📱 Responsive Design** - Works seamlessly on mobile, tablet, and desktop
 - **🎨 Clean UI** - Zomato-inspired design with modern aesthetics
 
+### App Link : mini-zomato.vercel.app
+
 ## 🚀 Getting Started
 
 ### Prerequisites
